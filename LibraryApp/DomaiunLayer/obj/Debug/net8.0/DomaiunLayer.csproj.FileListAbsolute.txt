@@ -1,0 +1,4 @@
+C:\Users\yusifama\Desktop\Booktask\LibraryApp\DomaiunLayer\obj\Debug\net8.0\DomaiunLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yusifama\Desktop\Booktask\LibraryApp\DomaiunLayer\obj\Debug\net8.0\DomaiunLayer.AssemblyInfoInputs.cache
+C:\Users\yusifama\Desktop\Booktask\LibraryApp\DomaiunLayer\obj\Debug\net8.0\DomaiunLayer.AssemblyInfo.cs
+C:\Users\yusifama\Desktop\Booktask\LibraryApp\DomaiunLayer\obj\Debug\net8.0\DomaiunLayer.csproj.CoreCompileInputs.cache
